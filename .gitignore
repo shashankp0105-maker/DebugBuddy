@@ -1,0 +1,10 @@
+build/
+*.class
+.env
+.env.*
+lib/*.jar
+.idea/
+.vscode/
+
+phase*-backup-*/
+release-backup-*/

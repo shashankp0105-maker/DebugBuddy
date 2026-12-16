@@ -1,0 +1,55 @@
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+PASS  all tracks plus profile and date isolation
+PASS  Python date filter and repeated count
+PASS  C filter
+PASS  legacy Java classification
+PASS  Python all-time filter
+PASS  language counts
+PASS  track progress
+PASS  mission totals
+PASS  Python recommendation by concept
+PASS  no-history track recommendation
+PASS  finished track has no recommendation
+PASS  filtered CSV with language column
+PASS  filtered report with scoped mission progress
+PASS  invalid language rejected
+TOTAL: 14
+PASS  7-day UTC boundary and profile isolation
+PASS  30-day filter
+PASS  all-time undated records
+PASS  repeat counts
+PASS  category and concept rankings
+PASS  zero-filled daily series
+PASS  all-time recent trend window
+PASS  active days
+PASS  report XP and recommendation
+PASS  HTML escaping
+PASS  exports omit raw diagnostics
+PASS  spreadsheet formula protection
+PASS  CSV quoting
+PASS  empty profile
+PASS  New profile starts at zero XP, level 1
+PASS  Failed compilation earns no XP
+PASS  Compile-only is not a mission pass
+PASS  Wrong output earns no XP
+PASS  First real mission pass gives 100 XP and badge
+PASS  Repeating mission cannot farm XP
+PASS  Progress survives new store instance
+PASS  Profiles isolated
+PASS  Recommendation follows error concept
+PASS  Default recommendation skips completed mission
+PASS  Actual corrected mission passes: 02  Ghost variable
+PASS  Level 2 at 200 XP
+PASS  Actual corrected mission passes: 03  The wrong container
+PASS  Actual corrected mission passes: 04  Beyond the array
+PASS  Actual corrected mission passes: 05  Empty reference
+PASS  Actual corrected mission passes: 06  Recursion rescue
+PASS  Actual corrected mission passes: 07  Scanner mismatch
+PASS  Actual corrected mission passes: 08  The return promise
+PASS  Java track grants 800 XP, level 5 and Java Champion
+PASS  Other tracks remain available
+PASS  Other profile remains untouched
+PASS GUI: language selector, filtered counts and track XP
+PASS  GUI: insights navigation, profile data, date filter, export disabled on unavailable data

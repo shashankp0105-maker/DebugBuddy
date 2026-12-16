@@ -1,0 +1,49 @@
+PASS  Successful compile and run
+PASS  Compile only
+PASS  Package and class detection
+PASS  Scanner input
+PASS  Missing semicolon | [Issue[code=compiler.err.expected, message=';' expected, line=1, column=84, runtime=false]]
+PASS  Cannot find symbol | [Issue[code=compiler.err.cant.resolve.location, message=cannot find symbol
+  symbol:   variable missing
+  location: class Main, line=1, column=81, runtime=false]]
+PASS  Incompatible types | [Issue[code=compiler.err.prob.found.req, message=incompatible types: java.lang.String cannot be converted to int, line=1, column=68, runtime=false]]
+PASS  Unclosed or misplaced block | [Issue[code=compiler.err.premature.eof, message=reached end of file while parsing, line=1, column=58, runtime=false]]
+PASS  Unclosed string literal | [Issue[code=compiler.err.unclosed.str.lit, message=unclosed string literal, line=1, column=71, runtime=false], Issue[code=compiler.err.premature.eof, message=reached end of file while parsing, line=1, column=82, runtime=false]]
+PASS  Duplicate declaration | [Issue[code=compiler.err.already.defined, message=variable n is already defined in method main(java.lang.String[]), line=1, column=75, runtime=false]]
+PASS  Non-static reference | [Issue[code=compiler.err.non-static.cant.be.ref, message=non-static variable x cannot be referenced from a static context, line=1, column=83, runtime=false]]
+PASS  Missing or invalid return | [Issue[code=compiler.err.missing.ret.stmt, message=missing return statement, line=1, column=36, runtime=false]]
+PASS  Uninitialized variable | [Issue[code=compiler.err.var.might.not.have.been.initialized, message=variable x might not have been initialized, line=1, column=88, runtime=false]]
+PASS  Unhandled checked exception | [Issue[code=compiler.err.unreported.exception.need.to.catch.or.throw, message=unreported exception java.lang.InterruptedException; must be caught or declared to be thrown, line=1, column=74, runtime=false]]
+PASS  Array index out of bounds | [Issue[code=java.lang.ArrayIndexOutOfBoundsException, message=java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 1, line=1, column=-1, runtime=true]]
+PASS  Null pointer | [Issue[code=java.lang.NullPointerException, message=java.lang.NullPointerException: Cannot invoke "String.length()" because "<local1>" is null, line=1, column=-1, runtime=true]]
+PASS  Arithmetic exception | [Issue[code=java.lang.ArithmeticException, message=java.lang.ArithmeticException: / by zero, line=1, column=-1, runtime=true]]
+PASS  Invalid number format | [Issue[code=java.lang.NumberFormatException, message=java.lang.NumberFormatException: For input string: "a", line=1, column=-1, runtime=true]]
+PASS  Invalid or exhausted input | [Issue[code=java.util.NoSuchElementException, message=java.util.NoSuchElementException, line=1, column=-1, runtime=true]]
+PASS  Index out of bounds | [Issue[code=java.lang.StringIndexOutOfBoundsException, message=java.lang.StringIndexOutOfBoundsException: Index 4 out of bounds for length 3, line=1, column=-1, runtime=true]]
+PASS  Invalid class cast | [Issue[code=java.lang.ClassCastException, message=java.lang.ClassCastException: class java.lang.Integer cannot be cast to class java.lang.String (java.lang.Integer and java.lang.String are in module java.base of loader 'bootstrap'), line=1, column=-1, runtime=true]]
+PASS  Stack overflow | [Issue[code=java.lang.StackOverflowError, message=java.lang.StackOverflowError, line=1, column=-1, runtime=true]]
+PASS  Execution timed out | [Issue[code=buddy.timeout, message=Program exceeded the 5-second execution limit., line=-1, column=-1, runtime=true]]
+PASS  Main method missing | [Issue[code=buddy.main, message=No public static void main(String[] args) entry point was found., line=-1, column=-1, runtime=true]]
+PASS  Exact diagnostic line
+PASS  Explanation mode: Roast
+PASS  Explanation mode: Beginner
+PASS  Explanation mode: Professor
+PASS  Explanation mode: Kannada
+PASS  Explanation mode: Hint only
+PASS  Hint does not show correction
+PASS  Persistent per-profile history
+PASS  Reload history from disk
+PASS  Clear one profile only
+PASS  Broken challenge rejected: 01  The missing full stop
+PASS  Broken challenge rejected: 02  Ghost variable
+PASS  Broken challenge rejected: 03  The wrong container
+PASS  Broken challenge rejected: 04  Beyond the array
+PASS  Broken challenge rejected: 05  Empty reference
+PASS  Broken challenge rejected: 06  Recursion rescue
+PASS  Broken challenge rejected: 07  Scanner mismatch
+PASS  Broken challenge rejected: 08  The return promise
+PASS  Fixed challenge accepted
+PASS  Wrong output rejected
+PASS  Local AI JSON decode
+ALL 45 CHECKS PASSED
+PASS  GUI opens, compiles, shows roast, highlights source line

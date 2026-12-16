@@ -1,0 +1,174 @@
+JDK 21 Linux, Python 3.13.5, GCC 14.2.0. Full source/test compilation with --release 17 passed.
+
+=== multi-arena.log ===
+PASS Existing Java reward preserved
+PASS 24 unique missions
+PASS Language-specific recommendation
+PASS Broken or wrong output rejected: Python 01  Indentation station
+PASS Corrected mission passes: Python 01  Indentation station / Hello Buddy
+
+PASS Replay grants no extra XP: Python 01  Indentation station
+PASS Broken or wrong output rejected: Python 02  Colon on leave
+PASS Corrected mission passes: Python 02  Colon on leave / Ready
+
+PASS Replay grants no extra XP: Python 02  Colon on leave
+PASS Broken or wrong output rejected: Python 03  Ghost name
+PASS Corrected mission passes: Python 03  Ghost name / 90
+
+PASS Replay grants no extra XP: Python 03  Ghost name
+PASS Broken or wrong output rejected: Python 04  List limits
+PASS Corrected mission passes: Python 04  List limits / 30
+
+PASS Replay grants no extra XP: Python 04  List limits
+PASS Broken or wrong output rejected: Python 05  Pizza division
+PASS Corrected mission passes: Python 05  Pizza division / 4
+
+PASS Replay grants no extra XP: Python 05  Pizza division
+PASS Broken or wrong output rejected: Python 06  Type tangle
+PASS Corrected mission passes: Python 06  Type tangle / 26
+
+PASS Replay grants no extra XP: Python 06  Type tangle
+PASS Broken or wrong output rejected: Python 07  Module meetup
+PASS Corrected mission passes: Python 07  Module meetup / 5.0
+
+PASS Replay grants no extra XP: Python 07  Module meetup
+PASS Broken or wrong output rejected: Python 08  Input rescue
+PASS Corrected mission passes: Python 08  Input rescue / 24
+
+PASS Replay grants no extra XP: Python 08  Input rescue
+PASS Broken or wrong output rejected: C 01  Missing full stop
+PASS Corrected mission passes: C 01  Missing full stop / Hello Buddy
+
+PASS Replay grants no extra XP: C 01  Missing full stop
+PASS Broken or wrong output rejected: C 02  Header invitation
+PASS Corrected mission passes: C 02  Header invitation / Hello
+
+PASS Replay grants no extra XP: C 02  Header invitation
+PASS Broken or wrong output rejected: C 03  Ghost identifier
+PASS Corrected mission passes: C 03  Ghost identifier / 90
+
+PASS Replay grants no extra XP: C 03  Ghost identifier
+PASS Broken or wrong output rejected: C 04  Linker promise
+PASS Corrected mission passes: C 04  Linker promise / 7
+
+PASS Replay grants no extra XP: C 04  Linker promise
+PASS Broken or wrong output rejected: C 05  Header typo
+PASS Corrected mission passes: C 05  Header typo / 5
+
+PASS Replay grants no extra XP: C 05  Header typo
+PASS Broken or wrong output rejected: C 06  Bracket trouble
+PASS Corrected mission passes: C 06  Bracket trouble / 25
+
+PASS Replay grants no extra XP: C 06  Bracket trouble
+PASS Broken or wrong output rejected: C 07  Loop rescue
+PASS Corrected mission passes: C 07  Loop rescue / 1
+2
+3
+
+PASS Replay grants no extra XP: C 07  Loop rescue
+PASS Broken or wrong output rejected: C 08  Input arithmetic
+PASS Corrected mission passes: C 08  Input arithmetic / 24
+
+PASS Replay grants no extra XP: C 08  Input arithmetic
+PASS Cross-language persistence and counts
+PASS Track badges
+PASS Profile isolation
+PASS Full arena 2400 XP and level 13
+PASS No unfinished mission
+56 checks passed
+
+
+=== gui43.log ===
+PASS GUI: Python and C mission routing, explicit reward check, duplicate prevention, per-language dashboard
+
+
+=== SmokeTest-43.log ===
+PASS  Successful compile and run
+PASS  Compile only
+PASS  Package and class detection
+PASS  Scanner input
+PASS  Missing semicolon | [Issue[code=compiler.err.expected, message=';' expected, line=1, column=84, runtime=false]]
+PASS  Cannot find symbol | [Issue[code=compiler.err.cant.resolve.location, message=cannot find symbol
+  symbol:   variable missing
+  location: class Main, line=1, column=81, runtime=false]]
+PASS  Incompatible types | [Issue[code=compiler.err.prob.found.req, message=incompatible types: java.lang.String cannot be converted to int, line=1, column=68, runtime=false]]
+PASS  Unclosed or misplaced block | [Issue[code=compiler.err.premature.eof, message=reached end of file while parsing, line=1, column=58, runtime=false]]
+PASS  Unclosed string literal | [Issue[code=compiler.err.unclosed.str.lit, message=unclosed string literal, line=1, column=71, runtime=false], Issue[code=compiler.err.premature.eof, message=reached end of file while parsing, line=1, column=82, runtime=false]]
+PASS  Duplicate declaration | [Issue[code=compiler.err.already.defined, message=variable n is already defined in method main(java.lang.String[]), line=1, column=75, runtime=false]]
+PASS  Non-static reference | [Issue[code=compiler.err.non-static.cant.be.ref, message=non-static variable x cannot be referenced from a static context, line=1, column=83, runtime=false]]
+PASS  Missing or invalid return | [Issue[code=compiler.err.missing.ret.stmt, message=missing return statement, line=1, column=36, runtime=false]]
+PASS  Uninitialized variable | [Issue[code=compiler.err.var.might.not.have.been.initialized, message=variable x might not have been initialized, line=1, column=88, runtime=false]]
+PASS  Unhandled checked exception | [Issue[code=compiler.err.unreported.exception.need.to.catch.or.throw, message=unreported exception java.lang.InterruptedException; must be caught or declared to be thrown, line=1, column=74, runtime=false]]
+PASS  Array index out of bounds | [Issue[code=java.lang.ArrayIndexOutOfBoundsException, message=java.lang.ArrayIndexOutOfBoundsException: Index 2 out of bounds for length 1, line=1, column=-1, runtime=true]]
+PASS  Null pointer | [Issue[code=java.lang.NullPointerException, message=java.lang.NullPointerException: Cannot invoke "String.length()" because "<local1>" is null, line=1, column=-1, runtime=true]]
+PASS  Arithmetic exception | [Issue[code=java.lang.ArithmeticException, message=java.lang.ArithmeticException: / by zero, line=1, column=-1, runtime=true]]
+PASS  Invalid number format | [Issue[code=java.lang.NumberFormatException, message=java.lang.NumberFormatException: For input string: "a", line=1, column=-1, runtime=true]]
+PASS  Invalid or exhausted input | [Issue[code=java.util.NoSuchElementException, message=java.util.NoSuchElementException, line=1, column=-1, runtime=true]]
+PASS  Index out of bounds | [Issue[code=java.lang.StringIndexOutOfBoundsException, message=java.lang.StringIndexOutOfBoundsException: Index 4 out of bounds for length 3, line=1, column=-1, runtime=true]]
+PASS  Invalid class cast | [Issue[code=java.lang.ClassCastException, message=java.lang.ClassCastException: class java.lang.Integer cannot be cast to class java.lang.String (java.lang.Integer and java.lang.String are in module java.base of loader 'bootstrap'), line=1, column=-1, runtime=true]]
+PASS  Stack overflow | [Issue[code=java.lang.StackOverflowError, message=java.lang.StackOverflowError, line=1, column=-1, runtime=true]]
+PASS  Execution timed out | [Issue[code=buddy.timeout, message=Program exceeded the 5-second execution limit., line=-1, column=-1, runtime=true]]
+PASS  Main method missing | [Issue[code=buddy.main, message=No public static void main(String[] args) entry point was found., line=-1, column=-1, runtime=true]]
+PASS  Exact diagnostic line
+PASS  Explanation mode: Roast
+PASS  Explanation mode: Beginner
+PASS  Explanation mode: Professor
+PASS  Explanation mode: Kannada
+PASS  Explanation mode: Hint only
+PASS  Hint does not show correction
+PASS  Persistent per-profile history
+PASS  Reload history from disk
+PASS  Clear one profile only
+PASS  Broken challenge rejected: 01  The missing full stop
+PASS  Broken challenge rejected: 02  Ghost variable
+PASS  Broken challenge rejected: 03  The wrong container
+PASS  Broken challenge rejected: 04  Beyond the array
+PASS  Broken challenge rejected: 05  Empty reference
+PASS  Broken challenge rejected: 06  Recursion rescue
+PASS  Broken challenge rejected: 07  Scanner mismatch
+PASS  Broken challenge rejected: 08  The return promise
+PASS  Fixed challenge accepted
+PASS  Wrong output rejected
+PASS  Local AI JSON decode
+ALL 45 CHECKS PASSED
+
+
+=== ProgressTest-43.log ===
+PASS  New profile starts at zero XP, level 1
+PASS  Failed compilation earns no XP
+PASS  Compile-only is not a mission pass
+PASS  Wrong output earns no XP
+PASS  First real mission pass gives 100 XP and badge
+PASS  Repeating mission cannot farm XP
+PASS  Progress survives new store instance
+PASS  Profiles isolated
+PASS  Recommendation follows error concept
+PASS  Default recommendation skips completed mission
+PASS  Actual corrected mission passes: 02  Ghost variable
+PASS  Level 2 at 200 XP
+PASS  Actual corrected mission passes: 03  The wrong container
+PASS  Actual corrected mission passes: 04  Beyond the array
+PASS  Actual corrected mission passes: 05  Empty reference
+PASS  Actual corrected mission passes: 06  Recursion rescue
+PASS  Actual corrected mission passes: 07  Scanner mismatch
+PASS  Actual corrected mission passes: 08  The return promise
+PASS  Java track grants 800 XP, level 5 and Java Champion
+PASS  Other tracks remain available
+PASS  Other profile remains untouched
+
+
+=== AnalyticsTest-43.log ===
+PASS  7-day UTC boundary and profile isolation
+PASS  30-day filter
+PASS  all-time undated records
+PASS  repeat counts
+PASS  category and concept rankings
+PASS  zero-filled daily series
+PASS  all-time recent trend window
+PASS  active days
+PASS  report XP and recommendation
+PASS  HTML escaping
+PASS  exports omit raw diagnostics
+PASS  spreadsheet formula protection
+PASS  CSV quoting
+PASS  empty profile
